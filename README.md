@@ -1,2 +1,1 @@
-# Valence-Changelog
-Hej
+Fixet fejl i F8
